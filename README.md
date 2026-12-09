@@ -12,7 +12,7 @@
 
 ## Contexto
 
-Trabalho da disciplina de Desenvolvimento Web (React e Next.js), feito em dupla por Gustavo Romagnoli Mazur e Caio Macedo. O enunciado pedia um sistema completo, front e back, e a dupla escolheu o universo dos Lanternas Verdes: a Tropa registra ocorrências em setores do espaço, e cada ocorrência tem prazo, responsável, status e histórico.
+Trabalho da primeira fase da disciplina Sistemas Web (React e Next.js), feito em dupla por Gustavo Romagnoli Mazur e Caio Macedo. O enunciado pedia um sistema completo, front e back, e a dupla escolheu o universo dos Lanternas Verdes: a Tropa registra ocorrências em setores do espaço, e cada ocorrência tem prazo, responsável, status e histórico.
 
 Os requisitos da disciplina viraram regras escritas em duas skills de agente (`.claude/skills/frontend-web` e `.claude/skills/backend-api`). O código foi desenvolvido com agentes de IA guiados por essas regras e auditado contra elas, e os relatórios da auditoria estão em [`docs/relatorios/`](docs/relatorios/README.md).
 
